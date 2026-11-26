@@ -1,0 +1,3 @@
+/home/jalal-82/working_directory/aemot_realtime_raw/build/CMakeFiles/evk3_decode.dir
+/home/jalal-82/working_directory/aemot_realtime_raw/build/CMakeFiles/edit_cache.dir
+/home/jalal-82/working_directory/aemot_realtime_raw/build/CMakeFiles/rebuild_cache.dir

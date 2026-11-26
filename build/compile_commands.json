@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/jalal-82/working_directory/aemot_realtime_raw/build",
+  "command": "/usr/bin/c++ -DBOOST_TIMER_DYN_LINK -DBOOST_TIMER_NO_LIB -I/home/jalal-82/working_directory/aemot_realtime_raw -isystem /usr/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/evk3_decode.dir/src/file_driver.cpp.o -c /home/jalal-82/working_directory/aemot_realtime_raw/src/file_driver.cpp",
+  "file": "/home/jalal-82/working_directory/aemot_realtime_raw/src/file_driver.cpp",
+  "output": "CMakeFiles/evk3_decode.dir/src/file_driver.cpp.o"
+},
+{
+  "directory": "/home/jalal-82/working_directory/aemot_realtime_raw/build",
+  "command": "/usr/bin/c++ -DBOOST_TIMER_DYN_LINK -DBOOST_TIMER_NO_LIB -I/home/jalal-82/working_directory/aemot_realtime_raw -isystem /usr/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/evk3_decode.dir/src/config.cpp.o -c /home/jalal-82/working_directory/aemot_realtime_raw/src/config.cpp",
+  "file": "/home/jalal-82/working_directory/aemot_realtime_raw/src/config.cpp",
+  "output": "CMakeFiles/evk3_decode.dir/src/config.cpp.o"
+},
+{
+  "directory": "/home/jalal-82/working_directory/aemot_realtime_raw/build",
+  "command": "/usr/bin/c++ -DBOOST_TIMER_DYN_LINK -DBOOST_TIMER_NO_LIB -I/home/jalal-82/working_directory/aemot_realtime_raw -isystem /usr/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/evk3_decode.dir/src/processing.cpp.o -c /home/jalal-82/working_directory/aemot_realtime_raw/src/processing.cpp",
+  "file": "/home/jalal-82/working_directory/aemot_realtime_raw/src/processing.cpp",
+  "output": "CMakeFiles/evk3_decode.dir/src/processing.cpp.o"
+}
+]

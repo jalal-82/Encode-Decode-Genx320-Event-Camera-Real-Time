@@ -1,0 +1,49 @@
+# Processing time window.
+# Set to null to process the entire recording.
+time:
+  start_seconds: null
+  end_seconds: 1
+
+# Output files.
+output:
+  csv_filename: "output.csv"
+
+# FIFO configuration.
+fifo:
+  size: 1
+  # sleep_seconds: 0.000190
+  sleep_seconds: 0
+  sleep_percentage: 0.95
+
+# LED configuration.
+led:
+  frequency_hz: 10000.0
+
+# ROI configuration.
+roi:
+  centre_x: 1
+  centre_y: 1
+  radius: 5
+
+# PLL configuration.
+pll:
+  # frequency_hz: 10000.0
+  frequency_hz: 0
+  phase: 0.0
+  alpha: 0.1
+  beta: 0.001
+  history_length: 32
+  enabled: true
+
+# Decoder configuration.
+decoder:
+  # unit_seconds: 0.000200
+  unit_seconds: 0
+  data_length: 32
+  packet_length: 35
+
+# Runtime logging.
+logging:
+  print_decoded_packets: true
+  print_pixel_statistics: true
+  print_summary: true
